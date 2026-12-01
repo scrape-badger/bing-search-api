@@ -1,0 +1,155 @@
+{
+  "result_count": 30,
+  "markets": [
+    {
+      "code": "en-US",
+      "name": "United States",
+      "country": "US"
+    },
+    {
+      "code": "en-GB",
+      "name": "United Kingdom",
+      "country": "GB"
+    },
+    {
+      "code": "en-CA",
+      "name": "Canada (English)",
+      "country": "CA"
+    },
+    {
+      "code": "fr-CA",
+      "name": "Canada (French)",
+      "country": "CA"
+    },
+    {
+      "code": "en-AU",
+      "name": "Australia",
+      "country": "AU"
+    },
+    {
+      "code": "en-IN",
+      "name": "India",
+      "country": "IN"
+    },
+    {
+      "code": "en-IE",
+      "name": "Ireland",
+      "country": "IE"
+    },
+    {
+      "code": "en-NZ",
+      "name": "New Zealand",
+      "country": "NZ"
+    },
+    {
+      "code": "en-ZA",
+      "name": "South Africa",
+      "country": "ZA"
+    },
+    {
+      "code": "de-DE",
+      "name": "Germany",
+      "country": "DE"
+    },
+    {
+      "code": "fr-FR",
+      "name": "France",
+      "country": "FR"
+    },
+    {
+      "code": "es-ES",
+      "name": "Spain",
+      "country": "ES"
+    },
+    {
+      "code": "it-IT",
+      "name": "Italy",
+      "country": "IT"
+    },
+    {
+      "code": "nl-NL",
+      "name": "Netherlands",
+      "country": "NL"
+    },
+    {
+      "code": "pt-BR",
+      "name": "Brazil",
+      "country": "BR"
+    },
+    {
+      "code": "pt-PT",
+      "name": "Portugal",
+      "country": "PT"
+    },
+    {
+      "code": "es-MX",
+      "name": "Mexico",
+      "country": "MX"
+    },
+    {
+      "code": "pl-PL",
+      "name": "Poland",
+      "country": "PL"
+    },
+    {
+      "code": "sv-SE",
+      "name": "Sweden",
+      "country": "SE"
+    },
+    {
+      "code": "da-DK",
+      "name": "Denmark",
+      "country": "DK"
+    },
+    {
+      "code": "fi-FI",
+      "name": "Finland",
+      "country": "FI"
+    },
+    {
+      "code": "nb-NO",
+      "name": "Norway",
+      "country": "NO"
+    },
+    {
+      "code": "ja-JP",
+      "name": "Japan",
+      "country": "JP"
+    },
+    {
+      "code": "ko-KR",
+      "name": "South Korea",
+      "country": "KR"
+    },
+    {
+      "code": "zh-CN",
+      "name": "China",
+      "country": "CN"
+    },
+    {
+      "code": "zh-TW",
+      "name": "Taiwan",
+      "country": "TW"
+    },
+    {
+      "code": "zh-HK",
+      "name": "Hong Kong",
+      "country": "HK"
+    },
+    {
+      "code": "ru-RU",
+      "name": "Russia",
+      "country": "RU"
+    },
+    {
+      "code": "tr-TR",
+      "name": "Turkey",
+      "country": "TR"
+    },
+    {
+      "code": "ar-SA",
+      "name": "Saudi Arabia",
+      "country": "SA"
+    }
+  ]
+}

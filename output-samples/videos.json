@@ -1,0 +1,227 @@
+{
+  "query": "espresso tutorial",
+  "market": "en-US",
+  "result_count": 20,
+  "results": [
+    {
+      "position": 1,
+      "title": "The Ultimate Guide to Brewing Perfect Espresso Shot as beginner barista",
+      "url": "https://www.youtube.com/watch?v=SSE-3sPJsOM",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.1f82q3uUBIwBq_wtKh_6swHgFo",
+      "duration": "03:20",
+      "source": "YouTube",
+      "publisher": "Dero_De_Barista",
+      "views": "108.5K ",
+      "published": "jul 31, 2023"
+    },
+    {
+      "position": 2,
+      "title": "The Espresso Guide For Beginners",
+      "url": "https://www.youtube.com/watch?v=ZuQu12vMQZM",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.tCQwAuzqN1qPeOugBQsp3gHgFo",
+      "duration": "07:36",
+      "source": "YouTube",
+      "publisher": "Joshua Weissman",
+      "views": "3.2M ",
+      "published": "oct 24, 2019"
+    },
+    {
+      "position": 3,
+      "title": "Espresso Basics: My Full Workflow + Tips for Better Shots #espresso #homebarista #coffeelover",
+      "url": "https://www.youtube.com/watch?v=95orG9T3Rds",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.MjdsxwnfOccBFnS4JIDbBQDKFo",
+      "duration": "01:28",
+      "source": "YouTube",
+      "publisher": "Barista in Pajamas",
+      "views": "3K ",
+      "published": "oct 13, 2025"
+    },
+    {
+      "position": 4,
+      "title": "Espresso Masterclass: How to Make the Perfect Shot at Home (Step-by-Step)",
+      "url": "https://www.youtube.com/watch?v=nXZc0P5SG-k",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.k0DnQrsLIZ7Uas8xAaOQVgEsDh",
+      "duration": "30:54",
+      "source": "YouTube",
+      "publisher": "Matteo D'Ottavio",
+      "views": "11.8K ",
+      "published": "aug 23, 2025"
+    },
+    {
+      "position": 5,
+      "title": "Your Guide to Perfect Home Espresso",
+      "url": "https://www.youtube.com/watch?v=1HKrqlZmYwM",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.egEA3t5m4CeBBEIRVwgxSgHgFo",
+      "duration": "06:06",
+      "source": "YouTube",
+      "publisher": "Clive Coffee",
+      "views": "246K ",
+      "published": "jun 22, 2021"
+    },
+    {
+      "position": 6,
+      "title": "How I Make Espresso: Tools and Techniques",
+      "url": "https://www.youtube.com/watch?v=xb3IxAr4RCo",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.39YwrquSu9CxiJMzrW_VfgHgFo",
+      "duration": "21:31",
+      "source": "YouTube",
+      "publisher": "James Hoffmann",
+      "views": "5.3M ",
+      "published": "mar 29, 2022"
+    },
+    {
+      "position": 7,
+      "title": "Step-by-Step Barista Tutorial for Beginners: 14 COFFES Cappuccino vs Latte vs Flat white vs Cortado",
+      "url": "https://www.youtube.com/watch?v=GkSsLK-Awaw",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.IuO3O84cZ4R7CR2eaZnrSAEsDh",
+      "duration": "11:45",
+      "source": "YouTube",
+      "publisher": "Dero_De_Barista",
+      "views": "204.4K ",
+      "published": "jan 15, 2025"
+    },
+    {
+      "position": 8,
+      "title": "How To Dial In Espresso On Any Machine (A Professional Barista Explains)",
+      "url": "https://www.youtube.com/watch?v=3_X1QhlkYMI",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.TYmXe0glAR6LwpmngHHqigHgFo",
+      "duration": "15:10",
+      "source": "YouTube",
+      "publisher": "European Coffee Trip",
+      "views": "343K ",
+      "published": "jun 17, 2021"
+    },
+    {
+      "position": 9,
+      "title": "Beginner's Guide on How To Use the Breville Barista Express Espresso Machine",
+      "url": "https://www.youtube.com/watch?v=BnIzjrVnlgc",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.xw1SoSDGPMn55qNaHBZGTgHgFo",
+      "duration": "06:54",
+      "source": "YouTube",
+      "publisher": "Espresso Doc.",
+      "views": "796.6K ",
+      "published": "may 18, 2024"
+    },
+    {
+      "position": 10,
+      "title": "Breville Bambino Plus for Beginners | Step by Step Tutorial for Brewing Espresso/Latte (PART 1)",
+      "url": "https://www.youtube.com/watch?v=EaIP2F_jZWM",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.reaArIX9m4Y49dQmMe9rTAEsDh",
+      "duration": "11:18",
+      "source": "YouTube",
+      "publisher": "Home Barista Corner",
+      "views": "358.8K ",
+      "published": "feb 9, 2024"
+    },
+    {
+      "position": 11,
+      "title": "The Essential Guide To Getting Started On Your Espresso Machine",
+      "url": "https://www.youtube.com/watch?v=c-27BTOAqig",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP._1chv4qXFeTAhpDVnYI4JgHgFo",
+      "duration": "30:41",
+      "source": "YouTube",
+      "publisher": "Morgan Eckroth",
+      "views": "328.3K ",
+      "published": "jan 20, 2023"
+    },
+    {
+      "position": 12,
+      "title": "The Barista Touch™ | The ultimate guide to setting up your espresso machine | Breville USA",
+      "url": "https://www.youtube.com/watch?v=KE9Sm7zu18o",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.0xJLd2hx56f6BkRwdolPNQHgFo",
+      "duration": "03:17",
+      "source": "YouTube",
+      "publisher": "Breville",
+      "views": "302.1K ",
+      "published": "dec 7, 2021"
+    },
+    {
+      "position": 13,
+      "title": "Mastering the Breville Barista Touch Impress: Pulling the Perfect Shot & Crafting Lattes Made Easy!",
+      "url": "https://www.youtube.com/watch?v=j9N8DmuiAms",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.6dHqHGBP2cjgNuvPatt8WAEsDh",
+      "duration": "06:23",
+      "source": "YouTube",
+      "publisher": "Espresso Outlet LLC",
+      "views": "56.8K ",
+      "published": "nov 6, 2024"
+    },
+    {
+      "position": 14,
+      "title": "Barista Basics: How to Calibrate Coffee for Perfect Espresso",
+      "url": "https://www.youtube.com/watch?v=Nbt9h9dZnnw",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.aSMqh99GA0ZnNNDAbLvaMwEsDh",
+      "duration": "17:40",
+      "source": "YouTube",
+      "publisher": "Dero_De_Barista",
+      "views": "50.4K ",
+      "published": "oct 8, 2025"
+    },
+    {
+      "position": 15,
+      "title": "Breville Barista Express Beginner’s Guide: Setup, How to Use & Pro Tips You NEED to Know",
+      "url": "https://www.youtube.com/watch?v=3qKgV-RE1ws",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.F0Adfv-zqzHkyYcUrQSVWwEsDh",
+      "duration": "06:04",
+      "source": "YouTube",
+      "publisher": "HiTechKing",
+      "views": "32.8K ",
+      "published": "9 months ago"
+    },
+    {
+      "position": 16,
+      "title": "Fix Bad Espresso: 6 Barista Tips That Actually Work",
+      "url": "https://www.youtube.com/watch?v=1RTQcRwLJz0",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.lMI0CqXknyRPPmBQuwJXCgEsDh",
+      "duration": "19:53",
+      "source": "YouTube",
+      "publisher": "Dero_De_Barista",
+      "views": "573.7K ",
+      "published": "10 months ago"
+    },
+    {
+      "position": 17,
+      "title": "A Barista Guide To Perfect Espresso (How to solve 16 common espresso problems!)",
+      "url": "https://www.youtube.com/watch?v=uX4wwCdHhVQ",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.pCCMa_P6bd3W7OnOkl_bLQHgFo",
+      "duration": "07:43",
+      "source": "YouTube",
+      "publisher": "European Coffee Trip",
+      "views": "410.4K ",
+      "published": "jun 14, 2022"
+    },
+    {
+      "position": 18,
+      "title": "The Best Espresso Tutorial (Part 2)",
+      "url": "https://www.youtube.com/watch?v=I6ti6NMCqsc",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.V_i_uWeE1kzKchMqQ-TCdAEsDh",
+      "duration": "37:36",
+      "source": "YouTube",
+      "publisher": "Lance Hedrick",
+      "views": "163.8K ",
+      "published": "oct 1, 2025"
+    },
+    {
+      "position": 19,
+      "title": "The Barista Pro™ | Set up your espresso machine in seven easy steps | Breville USA",
+      "url": "https://www.youtube.com/watch?v=nGE_3dgKm0k",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.o0iItjPgVV-1J4ZSuzG4lQHgFo",
+      "duration": "03:05",
+      "source": "YouTube",
+      "publisher": "Breville",
+      "views": "112.3K ",
+      "published": "dec 7, 2021"
+    },
+    {
+      "position": 20,
+      "title": "\"Espresso Calibration 101: Make BETTER Espresso in just 5 Simple Steps!",
+      "url": "https://www.youtube.com/watch?v=cGVWjE3BOQw",
+      "thumbnail_url": "https://th.bing.com/th/id/OVP.4UG_f7ZCN_Q715FG9HHuIgEsDh",
+      "duration": "10:58",
+      "source": "YouTube",
+      "publisher": "Dero_De_Barista",
+      "views": "115.2K ",
+      "published": "mar 20, 2024"
+    }
+  ]
+}
