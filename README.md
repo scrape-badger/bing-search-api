@@ -164,7 +164,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (9 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (12 KB)
 
 ### Search Bing in another market
 
@@ -238,7 +238,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/images.mjs) · [cURL](examples/curl/images.sh) · [Output sample](output-samples/images.json) (9 KB)
+[Node.js](examples/nodejs/images.mjs) · [cURL](examples/curl/images.sh) · [Output sample](output-samples/images.json) (8 KB)
 
 ### Search Bing Videos
 
@@ -389,7 +389,7 @@ A real response from `GET /v1/bing/search`, trimmed to the first items of each l
       "url": "https://www.forbes.com/advisor/business/software/best-crm-software/",
       "display_url": "https://www.forbes.com › advisor › business › software › best-crm-software",
       "site_name": "Forbes",
-      "snippet": "20 hours ago · Compare top CRM options to find the best fit for your needs and budget, and explore features, pricing and support …Read more",
+      "snippet": "1 day ago · Forbes Advisor reviewed dozens of CRM options on the market to help you find the best CRM software of 2026 for your …Read more",
       "deep_links": []
     },
     {
@@ -398,7 +398,7 @@ A real response from `GET /v1/bing/search`, trimmed to the first items of each l
       "url": "https://www.pcmag.com/picks/the-best-crm-software",
       "display_url": "https://www.pcmag.com › picks › the-best-crm-software",
       "site_name": "PCMag",
-      "snippet": "Nov 19, 2026 · We help you choose the right CRM for your business based on our in-depth testing.",
+      "snippet": "Nov 19, 2026 · The Best CRM Software for 2026 Customers are vital to any business, and customer relation management (CRM) …Read more",
       "deep_links": []
     }
   ],
@@ -406,16 +406,18 @@ A real response from `GET /v1/bing/search`, trimmed to the first items of each l
     {
       "position": 1,
       "title": "Trusted CRM for Service Teams | #1 Most Recommended",
-      "url": "https://www.bing.com/aclk?ld=e8HH65YyK3l8UuQREchItKRDVUCUwOtetcqQAtA-XrhmXaOlRkkWujgBj1-m07Eh_mwdXMYBc1fAoC-SFBHhwNX2-E-JnVWSgMwtsHBPEi3C_FcMX_kBimvvZTHO749tVvE7bXeopohiSfNXBi-_k9Qhk65rBbxjYkz2Er8f8vOHGM_02VB2b4yziZJuKoi…",
+      "url": "https://www.bing.com/aclk?ld=e83OskFiUhuxzIAi5SMpmLczVUCUyMU1hFdsR0qutRMNXncyRP2UhVIznpwYwHEnWj8GxUimdXZjM2wU87sr2a-BQZOjxXy4r6AWxetys3apz6QWEIzanTRpgMpkKyasWb7VoVq1IaAMTCi4C9LUaPz-IJpRsNjH_VQPIDf1iieBsbRPCIJ_dg-xZt_whkw…",
       "display_url": "https://www.getjobber.com",
-      "snippet": "Easy-to-compare Chart · Review CRM Pros & Cons · Best Enterprise Tools · CRM Options By Need"
+      "snippet": "Quote, schedule, invoice, and get paid—all in one place. Start a 14-Day Free Trial Today. Power your business with Jobber & Grow your revenue an average of 37% in your first year.",
+      "block": "top"
     },
     {
       "position": 2,
-      "title": "See Best CRM Software",
-      "url": null,
-      "display_url": "Etsy",
-      "snippet": null
+      "title": "Easy to Use CRM Software | Simple Contact Manager",
+      "url": "https://www.bing.com/aclk?ld=e8cD_Vvpn-dNZItG0bUxl6RDVUCUzhX1iyVjQtqp9iAFtT3r4oy2TRRXmjCAUDgaZTCDoeX-0clr-DezYSMUZgeo7BOyNKeC99X0inyzA1LOZDx3tEm9itX5lYLQwl1gEchM5MBHYm-jfiK_c4aMVVuOmWcuypFxUaHdUVwwA2x50ull8eIzyVy1H29Q3Ak…",
+      "display_url": "https://www.act.com › free-crm-trial",
+      "snippet": "A CRM built for real conversations, real follow ups, and real work. Get your Act! demo now. One Platform for Sales, Marketing & Customer Management. Budget-Friendly & Built To Scale.",
+      "block": "top"
     }
   ],
   "related_searches": [
@@ -547,6 +549,7 @@ There is also a [CLI](https://docs.scrapebadger.com/cli/overview?utm_source=gith
 - [Google SERP API](https://github.com/scrape-badger/google-serp-api): Organic results, ads, AI Overviews, People Also Ask and knowledge graph
 - [Yahoo Search API](https://github.com/scrape-badger/yahoo-search-api): Web results, ads, images, videos, news and autocomplete
 - [DuckDuckGo Scraper API](https://github.com/scrape-badger/duckduckgo-scraper): Web results, images, news, videos, suggestions and Instant Answers
+- [Brave Search API](https://github.com/scrape-badger/brave-search-api): Web results, rich blocks, images, videos, news and autocomplete
 
 ## Learn more
 

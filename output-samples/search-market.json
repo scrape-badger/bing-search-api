@@ -1,8 +1,8 @@
 {
   "query": "kaffeevollautomat test",
   "market": "de-DE",
-  "total_results": 5620,
-  "total_results_text": "5,620 results",
+  "total_results": 11900,
+  "total_results_text": "11,900 results",
   "result_count": 10,
   "results": [
     {
@@ -11,7 +11,7 @@
       "url": "https://www.chip.de/test-kaufberatung/haushalt-garten/kaffeevollautomaten-im-test-genuss-auf-knopfdruck_5a3909c4-6fd0-46f1-b9a4-b1614b442423.html",
       "display_url": "https://www.chip.de › test-kaufberatung › haushalt-garten › ...",
       "site_name": "CHIP",
-      "snippet": "Nov 23, 2026 · Finden Sie den besten Kaffeevollautomaten in unserem Test: Experten küren die Sieger bei Geschmack, Lautstärke …Read more",
+      "snippet": "Nov 23, 2026 · Finden Sie den besten Kaffeevollautomaten in unserem Test: Experten küren die Sieger bei Geschmack, Lautstärke …",
       "deep_links": []
     },
     {
@@ -20,7 +20,7 @@
       "url": "https://www.test.de/Kaffeevollautomaten-im-Test-4635644-0/",
       "display_url": "https://www.test.de",
       "site_name": "Stiftung Warentest",
-      "snippet": "Jul 17, 2026 · Kaffee auf Knopf­druck: Unser Kaffee­voll­automaten-Test zeigt, welche Maschinen köstlichen Espresso und Cappuccino …Read more",
+      "snippet": "Jul 17, 2026 · Nach dem Frei­schalten sehen Sie, welcher Kaffee­voll­automat Testsieger der Stiftung Warentest ist, und erhalten …",
       "deep_links": []
     },
     {
@@ -29,7 +29,7 @@
       "url": "https://www.faz.net/kaufkompass/test/der-beste-kaffeevollautomat/",
       "display_url": "https://www.faz.net › kaufkompass › test › der-beste-kaffeevolla…",
       "site_name": "faz.net",
-      "snippet": "Wir haben fünf neue Kaffeevollautomaten getestet. Unser neuer Testsieger ist der DeLonghi Eletta Ultra. Die Espresso-Ergebnisse, …Read more",
+      "snippet": "Wir haben fünf neue Kaffeevollautomaten getestet. Unser neuer Testsieger ist der DeLonghi Eletta Ultra. Die Espresso-Ergebnisse, …",
       "deep_links": []
     },
     {
@@ -38,7 +38,7 @@
       "url": "https://www.computerbild.de/bestenlisten/Kaffeevollautomat-Test-25658739.html",
       "display_url": "https://www.computerbild.de › bestenlisten",
       "site_name": "Computer Bild",
-      "snippet": "5 days ago · Im großen Kaffeevollautomaten-Test wurden Geräte aus unterschiedlichen Preisklassen unter die Lupe genommen – …Read more",
+      "snippet": "6 days ago · Im großen Kaffeevollautomaten-Test wurden Geräte aus unterschiedlichen Preisklassen unter die Lupe genommen – …",
       "deep_links": []
     },
     {
@@ -47,7 +47,7 @@
       "url": "https://www.testsieger.de/kaffeevollautomaten/",
       "display_url": "https://www.testsieger.de › kaffeevollautomaten",
       "site_name": "Testsieger.de",
-      "snippet": "In einem umfassenden Vergleichstest hat Computer Bild 25 verschiedene Kaffeevollautomaten unter 500 Euro genau unter die Lupe …Read more",
+      "snippet": "In einem umfassenden Vergleichstest hat Computer Bild 25 verschiedene Kaffeevollautomaten unter 500 Euro genau unter die Lupe …",
       "deep_links": []
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://www.netzwelt.de/vergleich/kaffeevollautomaten-test-2026.html",
       "display_url": "https://www.netzwelt.de › vergleich",
       "site_name": "NETZWELT",
-      "snippet": "Sep 28, 2026 · 19 Kaffeevollautomaten im Test: Wir vergleichen Espresso, Milchschaum, Bedienung und Reinigung. Welches Modell …Read more",
+      "snippet": "Sep 28, 2026 · 19 Kaffeevollautomaten im Test: Wir vergleichen Espresso, Milchschaum, Bedienung und Reinigung. Welches Modell …",
       "deep_links": []
     },
     {
@@ -65,7 +65,7 @@
       "url": "https://www.coffee-tasters.de/kaffeevollautomat-test/",
       "display_url": "https://www.coffee-tasters.de › kaffeevollauto…",
       "site_name": "Coffee Tasters",
-      "snippet": "ehrlicher Kaffeevollautomat Test mit Barista Patrick kostenlose Berichte mit Videos & Bildern entdecke den …Read more",
+      "snippet": "ehrlicher Kaffeevollautomat Test mit Barista Patrick kostenlose Berichte mit Videos & Bildern entdecke den …",
       "deep_links": []
     },
     {
@@ -74,7 +74,7 @@
       "url": "https://www.kaffeevollautomat-berater.de/testberichte/",
       "display_url": "https://www.kaffeevollautomat-berater.de › te…",
       "site_name": "Vollautomat Berater",
-      "snippet": "Aug 16, 2026 · Kaffeevollautomat Test 2026: Über 35 Modelle selbst getestet. Meine Erfahrungen, …Read more",
+      "snippet": "Aug 16, 2026 · Kaffeevollautomat Test 2026: Über 35 Modelle selbst getestet. Meine Erfahrungen, …",
       "deep_links": []
     },
     {
@@ -83,7 +83,7 @@
       "url": "https://www.testit.de/tag/kaffeevollautomat.html",
       "display_url": "https://www.testit.de › tag › kaffeevollautomat.…",
       "site_name": "testit",
-      "snippet": "Welcher Kaffeevollautomat bringt morgens wirklich guten Espresso in die Tasse? In unserem …Read more",
+      "snippet": "Welcher Kaffeevollautomat bringt morgens wirklich guten Espresso in die Tasse? In unserem …",
       "deep_links": []
     },
     {
@@ -92,38 +92,42 @@
       "url": "https://kitcheneers.de/kaffeevollautomat-test/",
       "display_url": "https://kitcheneers.de › kaffeevollautomat-test",
       "site_name": "kitcheneers",
-      "snippet": "Unser Kaffeevollautomat Test mit unabhängiger Bewertung, vielen Tipps & Tricks verrät Ihnen, worauf Sie …Read more",
+      "snippet": "Unser Kaffeevollautomat Test mit unabhängiger Bewertung, vielen Tipps & Tricks verrät Ihnen, worauf Sie …",
       "deep_links": []
     }
   ],
   "ads": [
     {
       "position": 1,
-      "title": "Kaffeevollautomat Test 2026 - Aktueller Test/Vergleich 2026",
-      "url": "https://www.bing.com/aclk?ld=e8m6sKAHob5dy7SVlsG5j_XzVUCUxcrvg1eSnZn4JKrS0wv_K2C8vwHwC_fJSPjyNk5aHmsEAb9glvk-NtlZTWBqfoRNx2N1itwdxvYrHVPNaj0mAQZqtumFXnRVRGZZFDzAkx4MKMzHZyh-raDytbQB7FOXFuSmNwkd6nNdIVtSUgxlqrC-EVeE5PEOFJkCerUxh_Q3mXc5vipU9YnKEneuezGMo&u=aHR0cHMlM2ElMmYlMmZ3d3cud2FyZW52ZXJnbGVpY2guZGUlMmZrYWZmZWV2b2xsYXV0b21hdCUyZiUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jb250ZW50JTNkc2VhcmNoJTI2dXRtX3Rlcm0lM2RhaWQtMTU2MDAwMDkxLWMtMjg3MjA2MjU0JTI2bXNjbGtpZCUzZGVmNzg3NDc2Y2I2ZTFmYjM0ZjVkMWY3OWY4MzhmNmJl&rlid=ef787476cb6e1fb34f5d1f79f838f6be&ntb=1",
-      "display_url": "https://www.warenvergleich.de › Test+Vergleich › 2026",
-      "snippet": "Top Produktvielfalt · Kaufberatung inklusive · Angepasste Varianten"
+      "title": "Kaffeevollautomat Test 2026 - Beste 10 Kaffeevollautomat",
+      "url": "https://www.bing.com/aclk?ld=e8IF-pe43LUEkS5yF5mZcvZzVUCUyDCB2nfoZf2q3GSuQAfb3O36jQFG-kIf7XMKKsjc_iIOfBN_upfkXiISkysstOlYVes3dDpAFk4rWhmu2-rXDPAefGvr3CKHO2U5Vqj1j4YBqaJuPM5aO6EQY9Y6Yd7ymZoozPkuXYnWw_u3JzVtFOmWSy-v5-zX4V4MBL1wtdOwr1k77bqIlEIpctMoGPasU&u=aHR0cHMlM2ElMmYlMmZ3YXJlbnRlc3QudmVyZ2xlaWNoLm9yZyUyZmthZmZlZXZvbGxhdXRvbWF0JTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NvbnRlbnQlM2RzZWFyY2glMjZ1dG1fdGVybSUzZGFpZC0xNDYwMDA5NTgtYy0yNzc4MzA1ODIlMjZtc2Nsa2lkJTNkNGEwZGE2ZjMyZWFiMWI3MWZhZjNjZGZjNGZmODIzMTg&rlid=4a0da6f32eab1b71faf3cdfc4ff82318&ntb=1",
+      "display_url": "https://warentest.vergleich.org › Test+Vergleich › 2026",
+      "snippet": "TÜV geprüftes Onlineportal: Kaffeevollautomat Test. Kaffeevollautomat Test. Vergleichssieger online vergleichen!",
+      "block": "bottom"
     },
     {
       "position": 2,
-      "title": "Kaffeevollautomat Test 2026 - Test 2026",
-      "url": "https://www.bing.com/aclk?ld=e8biP161-1AzYh2hMuqrxVszVUCUwNKIjdKDXbW6XbC-JBxEAzOacBl3d103UDQtKl3MhbcWW1epDgxszQ2DR4AuDjDcrOpgpCEL_oLZJJh68CkOjTK-tLTxn3J7U2mYW_UA0AUDfITPe7nNTO0RUHK9Q0wBwz1RksTbSea-Az0iMCOdRr1mTy3HJea9aUnejRLcYoZ1OADoDAvdGmz9h84pVk4j0&u=aHR0cHMlM2ElMmYlMmZ3YXJlbnRlc3QudmVyZ2xlaWNoLm9yZyUyZmthZmZlZXZvbGxhdXRvbWF0JTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NvbnRlbnQlM2RzZWFyY2glMjZ1dG1fdGVybSUzZGFpZC0xNDYwMDA5NTgtYy0yNzc4MzA1ODIlMjZtc2Nsa2lkJTNkMzY0NjQ1NDBhNzVhMTQ2N2E4NDcyZTRmOTQwYzYwZjQ&rlid=36464540a75a1467a8472e4f940c60f4&ntb=1",
-      "display_url": "https://warentest.vergleich.org › Test+Vergleich › 2026",
-      "snippet": "1. De'Longhi - ab 1.199,00 € · 2. Siemens - ab 747,00 €"
+      "title": "Kaffeevollautomat Test 2026 - Unser Test & Vergleich",
+      "url": "https://www.bing.com/aclk?ld=e8CgBzlpDi48IzGV3G99Wa8zVUCUw0TUvzvL_EegeJLwQAxfeAdGWCUykQTZD03MFPHzHhUt1Erh9t1xYhk4vEaff2T-mEtc9ikUuBaD59Z5MEN9tg6MSurLkIAJNbl67HQTkI9VFs3YwRo5MPbgP6VQhNC79kQd5pJPmsi8M-rKB072i5jk8Z0f9LxMsckmR70dgSNkR6kxPVK2rnHdzzlYzMmW0&u=aHR0cHMlM2ElMmYlMmZ3d3cud2FyZW52ZXJnbGVpY2guZGUlMmZrYWZmZWV2b2xsYXV0b21hdCUyZiUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jb250ZW50JTNkc2VhcmNoJTI2dXRtX3Rlcm0lM2RhaWQtMTU2MDAwMDkxLWMtMjg3MjA2MjU0JTI2bXNjbGtpZCUzZGIyMjRmYmIzNWQyMDFlZmQxM2VkOTBiYzNjNzNmYjY0&rlid=b224fbb35d201efd13ed90bc3c73fb64&ntb=1",
+      "display_url": "https://www.warenvergleich.de › Test+Vergleich › 2026",
+      "snippet": "Die besten \"Kaffeevollautomat Test\" im Test und Vergleich 2026. Jetzt \"Kaffeevollautomat Test\" vergleichen, online bestellen & Geld sparen!",
+      "block": "bottom"
     },
     {
       "position": 3,
-      "title": "Kaffeevollautomat Test 2026",
-      "url": "https://www.bing.com/aclk?ld=e8lQGcH5hoxNMa_3s-fklwyzVUCUzmMze2LVfpjeN-FcnZ4FsFv9OYArFkK7kAhPEM5v3cr-ZkigPjcOR2-CdpZujgDhCnuNaECvcu1Tbz-gNfcT6xnWXQJhToNR4c_eCAZI_aSkbzsF4I1MnChzq7ZlauGD8KgoTlF8ej3tO-KEfqGUyUvkSQNmkK8PzBj5kCY6OsADtZQQkKI5Mll3kI9GFrV5s&u=aHR0cHMlM2ElMmYlMmZ3d3cudmVyZ2xlaWNoLm9yZyUyZmthZmZlZXZvbGxhdXRvbWF0JTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NvbnRlbnQlM2RzZWFyY2glMjZ1dG1fdGVybSUzZGFpZC0xNDYwMDA5NTgtYy0yNzc4MzA1ODIlMjZtc2Nsa2lkJTNkNTQ0YmQ3YjM2NDFlMThlNWY4YjBiY2JjNTc0OGNjYzM&rlid=544bd7b3641e18e5f8b0bcbc5748ccc3&ntb=1",
-      "display_url": "https://www.vergleich.org",
-      "snippet": null
+      "title": "Kaffeevollautomat Test 2026 - WELT Test & Vergleich 2026",
+      "url": "https://www.bing.com/aclk?ld=e8fQCZhBI8dO1i2oIxZ_TZKDVUCUw6HEQt6bkNKln0ksQwxOafH_Y-x7hZ4ZYwESlBdVD5P_IATlvn9vfRr7lNS_LuLiMKl1a-cCfGFdr5bqk_KXHeolJ3yGprA8X1ppewNGsBZxJmXwecvqAZ_oK1x49Q4hbwgjCbu5MUH23am6HL4aNC6d6bUI-SK5A0sB4oSSSGuJs9gKp-qPiUnvcAA2mMPDo&u=aHR0cHMlM2ElMmYlMmZ3d3cud2VsdC5kZSUyZnZlcmdsZWljaCUyZmthZmZlZXZvbGxhdXRvbWF0JTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NvbnRlbnQlM2RzZWFyY2glMjZ1dG1fdGVybSUzZGFpZC0xNDYwMTI0ODgtYy02NTA0MjQ4NTAlMjZtc2Nsa2lkJTNkNDJlMDRjMzU2YTYwMTcwNmMzMTcyNzNhMGIzMzE2Mzc&rlid=42e04c356a601706c317273a0b331637&ntb=1",
+      "display_url": "https://www.welt.de › Test+Vergleich › 2026",
+      "snippet": "Aktuelle Top 7 gesucht? Jetzt Kaffeevollautomat vergleichen & günstig bestellen! Verfügbarkeit, Preis, Funktionen und Kundenerfahrungen vergleichen - objektiv & aktuell!",
+      "block": "bottom"
     },
     {
       "position": 4,
-      "title": "Kaffeevollautomat Test 2026 - Test 2026",
-      "url": "https://www.bing.com/aclk?ld=e8biP161-1AzYh2hMuqrxVszVUCUwNKIjdKDXbW6XbC-JBxEAzOacBl3d103UDQtKl3MhbcWW1epDgxszQ2DR4AuDjDcrOpgpCEL_oLZJJh68CkOjTK-tLTxn3J7U2mYW_UA0AUDfITPe7nNTO0RUHK9Q0wBwz1RksTbSea-Az0iMCOdRr1mTy3HJea9aUnejRLcYoZ1OADoDAvdGmz9h84pVk4j0&u=aHR0cHMlM2ElMmYlMmZ3YXJlbnRlc3QudmVyZ2xlaWNoLm9yZyUyZmthZmZlZXZvbGxhdXRvbWF0JTJmJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NvbnRlbnQlM2RzZWFyY2glMjZ1dG1fdGVybSUzZGFpZC0xNDYwMDA5NTgtYy0yNzc4MzA1ODIlMjZtc2Nsa2lkJTNkMzY0NjQ1NDBhNzVhMTQ2N2E4NDcyZTRmOTQwYzYwZjQ&rlid=36464540a75a1467a8472e4f940c60f4&ntb=1",
-      "display_url": "https://warentest.vergleich.org › Test+Vergleich › 2026",
-      "snippet": "1. De'Longhi - ab 1.199,00 € · 2. Siemens - ab 747,00 €"
+      "title": "Kaffeevollautomat Test 2026",
+      "url": "https://www.bing.com/aclk?ld=e8LZ6toxpPB8fwZJFksIHaPzVUCUyQUnXBmgXENAzz51zV2sEoiTvmln0GyiRO4BqamC868jyrMBcNrlcnNB9kBmbFYWrymKtAVtXIO5iXBi9GSofKSp6TrTLfut9e7WOe4dZA89z1IbgLpbiV9kTaJen9Luoyl_0BGfrDrknLihUTWyLjQr6QpNQqHvAV9LgS2UBRCvkfNrnF3toag-xx-HOkWMY&u=aHR0cHMlM2ElMmYlMmZ3d3cud2FyZW52ZXJnbGVpY2guZGUlMmZrYWZmZWV2b2xsYXV0b21hdCUyZiUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jb250ZW50JTNkc2VhcmNoJTI2dXRtX3Rlcm0lM2RhaWQtMTU2MDAwMDkxLWMtMjg3MjA2MjU0JTI2bXNjbGtpZCUzZDA3MThlZmFkNGJiZTFhMTM4Y2EyODRhMjJhZWQ0NGQx&rlid=0718efad4bbe1a138ca284a22aed44d1&ntb=1",
+      "display_url": "https://www.warenvergleich.de",
+      "snippet": "Unser Test & Vergleich",
+      "block": "right"
     }
   ],
   "related_searches": [
